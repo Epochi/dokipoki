@@ -1,8 +1,8 @@
 currency: "EUR"
 tiers:
   - name: "Animatorius"
-    price: 100
-    price_label: "Nuo 100 €/val."
+    price: 110
+    price_label: "Nuo 110 €/val."
   - name: "KOOOSMINIS animatorius"
     price: 150
     price_label: "Nuo 150 €/val."
