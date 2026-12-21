@@ -1,10 +1,10 @@
 ---
 published: true
 title: Mokslo ir žinių diena kitaip!
-seo_title: "Mokslo ir žinių diena kitaip: idėjos šventei | DokiPoki"
+seo_title: "Mokslo ir žinių diena kitaip: idėjos šventei | DOKI POKI"
 description: "Mokslo metų pradžios šventės idėjos vaikams: linksmybių mokykla, Hario Poterio programa ir interaktyvios veiklos su animatoriais."
 ---
-Mokslo ir žinių diena kiekvienam vaikui yra tikrai ypatinga ir simbolizuoja naują pradžią, naujus nuotykius ir kartais naujus draugus. Tėveliams ir mokytojams tenka svarbi užduotis – sukurti gražią ir smagią šventę vaikams ir auklėtiniams. Doki Poki personažai skuba Jums į pagalbą su interaktyviomis programomis, kurių metu animatoriai sukurs nepamirštamą ir įspūdžių kupiną renginį! 
+Mokslo ir žinių diena kiekvienam vaikui yra tikrai ypatinga ir simbolizuoja naują pradžią, naujus nuotykius ir kartais naujus draugus. Tėveliams ir mokytojams tenka svarbi užduotis – sukurti gražią ir smagią šventę vaikams ir auklėtiniams. DOKI POKI personažai skuba Jums į pagalbą su interaktyviomis programomis, kurių metu animatoriai sukurs nepamirštamą ir įspūdžių kupiną renginį! 
 
 <p>
 Jeigu planuojate mokslo metų pradžios renginį darželyje ar mokykloje, peržiūrėkite mūsų <a href="/programos/rugsejo-1/">Rugsėjo 1 programą</a>. Programa gali vykti vienai grupei, klasei arba visai įstaigai.
@@ -39,4 +39,4 @@ Jeigu planuojate mokslo metų pradžios renginį darželyje ar mokykloje, perži
 
 Susitikime Rugsėjo pirmosios šventėje ir drauge sukurkime tikrą vakarėlį, kad naujus mokslo metus pradėtumėte su trenksmu!
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

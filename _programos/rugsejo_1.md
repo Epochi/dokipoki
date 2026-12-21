@@ -3,8 +3,8 @@ layout: programa
 title: "Rugsėjo 1"
 display_title: "Rugsėjo 1 programa darželiams ir mokykloms"
 order: 2
-intro: "Rugsėjo 1 šventė su Doki Poki - žaidimai, šokiai, burbulai ir smagi pradžia naujiems mokslo metams."
-seo_title: "Rugsėjo 1 programa darželiams ir mokykloms | Animatoriai vaikams | DOKIPOKI"
+intro: "Rugsėjo 1 šventė su DOKI POKI - žaidimai, šokiai, burbulai ir smagi pradžia naujiems mokslo metams."
+seo_title: "Rugsėjo 1 programa darželiams ir mokykloms | Animatoriai vaikams | DOKI POKI"
 description: "Rugsėjo 1 programa darželiams ir mokykloms su animatoriais, žaidimais, šokiais, burbulais ir veiklomis vaikams. Programą suderiname pagal vaikų skaičių, amžių ir šventės vietą."
 image: "/img/programos/darzelis/klounai.jpg"
 card_image: "/img/programos/darzelis/klounai.jpg"
@@ -35,7 +35,7 @@ hide_program_hero: true
       "description": "{{ page.description | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [
@@ -254,7 +254,7 @@ hide_program_hero: true
       <div class="dp-item dp-cta-item">
         <div class="card">
           <div class="card-image dp-cta-logo-wrap">
-            <img src="/img/social/og-default.webp" alt="Doki Poki personažai logotipas" loading="lazy" decoding="async">
+            <img src="/img/social/og-default.webp" alt="DOKI POKI personažai logotipas" loading="lazy" decoding="async">
           </div>
 
           <div class="card-content center-align" style="padding: 28px 26px 34px 26px;">

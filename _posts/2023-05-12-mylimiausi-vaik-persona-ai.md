@@ -1,7 +1,7 @@
 ---
 published: true
 title: Mylimiausi vaikų personažai
-seo_title: "Mylimiausi vaikų personažai: TOP 10 šventei | DokiPoki"
+seo_title: "Mylimiausi vaikų personažai: TOP 10 šventei | DOKI POKI"
 description: "TOP 10 vaikų mylimiausių personažų gimtadieniams ir šventėms: nuo Žmogaus Voro ir Elzos iki Vienaragės ir kitų herojų."
 ---
 
@@ -69,4 +69,4 @@ Jei norite iškart pamatyti visą pasirinkimą vienoje vietoje, peržiūrėkite 
 
 Iki susitikimo!
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

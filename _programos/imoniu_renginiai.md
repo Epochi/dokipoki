@@ -10,7 +10,7 @@ hero_focus_y: "43%"
 permalink: /programos/imoniu-renginiai/
 body_class: page-programa page-programa-imoniu-renginiai
 link: /programos/imoniu-renginiai/
-seo_title: "Įmonių renginiai su animatoriais vaikams | Premium sprendimai | Doki Poki"
+seo_title: "Įmonių renginiai su animatoriais vaikams | Premium sprendimai | DOKI POKI"
 description: "Vaikų zona įmonių renginiams, šeimų dienoms ir festivaliams: individualios programos, komanda, veiklų stotelės, eksperimentai ir didelio srauto valdymas."
 corporate_inquiry_form: true
 ---
@@ -36,7 +36,7 @@ corporate_inquiry_form: true
       "description": "{{ page.description | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [

@@ -1,7 +1,7 @@
 ---
 published: true
 title: Kokia geriausia Kalėdinė dovana vaikui?
-seo_title: "Kokia geriausia kalėdinė dovana vaikui? | DokiPoki"
+seo_title: "Kokia geriausia kalėdinė dovana vaikui? | DOKI POKI"
 description: "Prasmingos kalėdinės dovanos idėjos vaikui: patirtys, laikas kartu ir autentiškas Kalėdų Senelio apsilankymas namuose."
 ---
 
@@ -10,4 +10,4 @@ Artėjant magiškam Kalėdų laikotarpiui, pradedame sukti galvą, kokias geriau
 
 Dar viena nuostabi dovana ir būdas, kaip išsaugoti tikėjimą Kalėdų stebuklu, ir skatinti vaiką tikėti gerumu yra pasikviesti nuostabų autentišką Kalėdų Senelį į savo namus! Žinoma, svarbiausia ne Kalėdų Senelio dovanų maišo dydis, o  būtent skatinimas patikėti svajonių išsipildymu! Sulaukę tokio svečio vaikai pasijaučia ypatingi, neužmiršti, mylimi ir susilaukia daug dėmesio ir šilumos iš pasakose aprašomo visų pasaulio vaikų herojaus. 
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

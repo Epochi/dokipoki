@@ -1,10 +1,10 @@
 ---
 title: Kaip surengti įsimintiną mažylio krikštynų šventę?
-seo_title: "Kaip surengti įsimintiną krikštynų šventę? | DokiPoki"
+seo_title: "Kaip surengti įsimintiną krikštynų šventę? | DOKI POKI"
 description: "Patarimai krikštynų šventei: tinkamas personažas, vaikų veiklos, programa ir vietos pasirinkimas, kad šventė būtų sklandi ir smagi."
 ---
 
-Vaiko krikštynos yra viena svarbiausių švenčių tiek tėveliams, tiek ir mažylio giminaičiams. Dažnu atveju ši šventė reikalauja didelio pasiruošimo – svarbi tinkama šventės vieta, programa, svečių ir jų vaikų užimtumas. DokiPoki animatorių komanda pateikia keletą patarimų, kaip lengvai ir be didelių rūpesčių surengti nepamirštamą mažylio krikšto šventę!
+Vaiko krikštynos yra viena svarbiausių švenčių tiek tėveliams, tiek ir mažylio giminaičiams. Dažnu atveju ši šventė reikalauja didelio pasiruošimo – svarbi tinkama šventės vieta, programa, svečių ir jų vaikų užimtumas. DOKI POKI animatorių komanda pateikia keletą patarimų, kaip lengvai ir be didelių rūpesčių surengti nepamirštamą mažylio krikšto šventę!
 
 ## PERSONAŽAS
 
@@ -13,7 +13,7 @@ Dažniausiai būtent krikštynų šventės metu mažylis pirmą kartą susitinka
 ## PROGRAMA
 Krikštynų šventėje dažnai dalyvauja skirtingo amžiaus vaikai, tad svarbu atsižvelgti į programą, kuri būtų įdomi ir įtraukianti įvairaus amžiaus vaikus.
 
-- **Šokiai** – DokiPoki animatorių komanda pasirūpina, kad šventėje netrūktų vaikams gerai pažįstamų dainelių ir šokių su lengvai įsimenamais judesiais, kad ir mažiausieji šventės dalyviai galėtų smagiai šokti!
+- **Šokiai** – DOKI POKI animatorių komanda pasirūpina, kad šventėje netrūktų vaikams gerai pažįstamų dainelių ir šokių su lengvai įsimenamais judesiais, kad ir mažiausieji šventės dalyviai galėtų smagiai šokti!
 - **Aktyvūs žaidimai** – vedame aktyvius ir nesudėtingus žaidimus, kurių metu vaikučiai lavina savo motoriką, mokosi komandiškumo, išbando savo jėgas ir, žinoma, daug juokiasi!
 - **Blizgančios taturuitės** – tam, kad šventė būtų tikrai įsimintina, puošiame vaikučių rankytes spalvotomis, blizgančiomis tatuiruotėmis su pasirinktu paveikslėliu – tai puiki alternatyva veidukų dažymui spalvotais dažais, jas mielai sutinka pasidaryti net ir mažiausieji šventės dalyviai! 
 - **Balionų lankstymas** – ilgi, lankstomi balionai patinka tiek mažyliams, tiek ir vyresniems vaikams. Mažiesiems galime pasiūlyti įvairių gyvūnėlių figūras (drugelį, šuniuką, žirafą ar triušiuką), vyresniems – kardus ar gėlytes.
@@ -24,4 +24,4 @@ Krikštynų šventei rekomenduojame rinktis sodybas ar erdves su atviromis teras
 
 Tikimės, kad šie patarimai Jums padės surengti iš tiesų nepamirštamą ir smagią krikštynų šventę!
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

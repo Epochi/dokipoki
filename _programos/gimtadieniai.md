@@ -8,7 +8,7 @@ image: "/gallery/top/IMG_0604.webp"
 permalink: /programos/gimtadieniai/
 body_class: page-programa page-programa-gimtadieniai
 link: /programos/gimtadieniai/
-seo_title: "Vaikų gimtadienio programa su animatoriais Vilniuje | DOKIPOKI"
+seo_title: "Vaikų gimtadienio programa su animatoriais Vilniuje | DOKI POKI"
 description: "Vaikų gimtadienio programa su žaidimais, šokiais, veidukų piešimu, balionais ir tatuiruotėmis. Gimtadienio programą suderiname pagal vaikų skaičių, šventės vietą ir pasirinktą personažą."
 ---
 
@@ -32,7 +32,7 @@ description: "Vaikų gimtadienio programa su žaidimais, šokiais, veidukų pie�
       "description": "{{ page.intro | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [
@@ -62,7 +62,7 @@ description: "Vaikų gimtadienio programa su žaidimais, šokiais, veidukų pie�
           </div>
 
           <div class="card-content">
-            <h3 class="section-header">Gimtadienis su Doki Poki personažais</h3>
+            <h3 class="section-header">Gimtadienis su DOKI POKI personažais</h3>
 
             <ul class="kg-font kg-font--small dp-bullets">
               <li>- Judrūs komandiniai žaidimai, šokiai ir muzika</li>
@@ -105,7 +105,7 @@ description: "Vaikų gimtadienio programa su žaidimais, šokiais, veidukų pie�
       <div class="dp-item dp-cta-item">
         <div class="card">
           <div class="card-image dp-cta-logo-wrap">
-            <img src="/img/social/og-default.webp" alt="Doki Poki personažai logotipas" loading="lazy" decoding="async">
+            <img src="/img/social/og-default.webp" alt="DOKI POKI personažai logotipas" loading="lazy" decoding="async">
           </div>
 
           <div class="card-content center-align" style="padding: 28px 26px 34px 26px;">

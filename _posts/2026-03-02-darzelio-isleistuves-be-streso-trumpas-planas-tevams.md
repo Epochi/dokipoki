@@ -53,6 +53,6 @@ Taip išvengsite streso ir galėsite ramiai mėgautis švente nepriklausomai nuo
 - Programa pritaikoma pagal vaikų skaičių, amžių ir vietą
 
 Jei planuojate darželio išleistuves Vilniuje ar Kaune, galime padėti parinkti tinkamiausią programą ir personažus pagal jūsų grupės poreikį.  
-Visas programas rasite čia: [darželio išleistuvės su DokiPoki](/programos/darzelio_isleistuves/).
+Visas programas rasite čia: [darželio išleistuvės su DOKI POKI](/programos/darzelio_isleistuves/).
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

@@ -6,7 +6,7 @@ personazas: LEGO Lenktynininkai
 has_page: true
 permalink: /personazai/lego-lenktynininkai/
 
-seo_title: "LEGO Lenktynininkai - animatoriai vaikų šventėms Vilniuje ir Kaune | Doki Poki"
+seo_title: "LEGO Lenktynininkai - animatoriai vaikų šventėms Vilniuje ir Kaune | DOKI POKI"
 description: "LEGO Lenktynininkai - energingi animatoriai vaikų šventėms Vilniuje ir Kaune. Puikiai tinka LEGO vakarėliui, LEGO gimtadieniui ir teminei vaikų šventei."
 og_image: "/img/personazai/600LEGO_lenktynininkai.jpg"
 img_alt: "LEGO Lenktynininkai - LEGO lenktynių animatoriai vaikų šventei Vilniuje"
@@ -20,4 +20,4 @@ LEGO Lenktynininkai ypač tinka vaikų gimtadieniams, prekybos centrų renginiam
 
 Šiuos personažus galima užsakyti vaikų šventei, kai vaikas tiesiog labai mėgsta LEGO konstruktorius, lenktynių temą ar ryškius, žaismingus personažus.
 
-LEGO Lenktynininkų kostiumai sukurti specialiai DokiPoki komandai, todėl tai autoriniai LEGO stiliaus personažai. Šiuos personažus galima rinktis kaip šventės akcentą. Daugiau idėjų rasite įraše <a href="/blog/lego-gimtadienis-kaip-suplanuoti-lego-lenktynes-vaikams">LEGO vakarėlis: kaip suplanuoti LEGO lenktynes vaikams</a>.
+LEGO Lenktynininkų kostiumai sukurti specialiai DOKI POKI komandai, todėl tai autoriniai LEGO stiliaus personažai. Šiuos personažus galima rinktis kaip šventės akcentą. Daugiau idėjų rasite įraše <a href="/blog/lego-gimtadienis-kaip-suplanuoti-lego-lenktynes-vaikams">LEGO vakarėlis: kaip suplanuoti LEGO lenktynes vaikams</a>.

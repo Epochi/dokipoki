@@ -1,7 +1,7 @@
 ---
 published: true
 title: "LEGO vakarėlis: kaip suplanuoti LEGO lenktynes vaikams"
-seo_title: "LEGO vakarėlis ir LEGO lenktynės vaikams | Idėjos ir planas | Doki Poki"
+seo_title: "LEGO vakarėlis ir LEGO lenktynės vaikams | Idėjos ir planas | DOKI POKI"
 description: "Kaip suplanuoti LEGO gimtadienį ar LEGO lenktynes vaikams: renginio eiga, registracija, srautų valdymas, konstravimo zona ir praktinės idėjos organizatoriams."
 og_image: "/img/programos/lego/Hero.jpg"
 ---
@@ -79,4 +79,4 @@ Jei ieškote temos, kuri būtų vizualiai stipri, lengvai komunikuojama ir patik
 
 Šiuo metu siūlomas programas rasite mūsų [programų puslapyje](/programos/).
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

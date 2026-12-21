@@ -2,8 +2,8 @@
 layout: programa
 title: "Darželio išleistuvės"
 order: 9
-intro: "Darželio išleistuvės su Doki Poki – daug juoko, judrių veiklų ir smagios šventės visai grupei!"
-seo_title: "Darželio išleistuvių programos | Doki Poki"
+intro: "Darželio išleistuvės su DOKI POKI – daug juoko, judrių veiklų ir smagios šventės visai grupei!"
+seo_title: "Darželio išleistuvių programos | DOKI POKI"
 description: "Darželio išleistuvių programos su 2 animatoriais, skirtingomis temomis ir greitu suderinimu per Messenger."
 image: "/img/programos/darzelis/darzelio-isleistuves.jpg"
 permalink: /programos/darzelio_isleistuves/
@@ -34,7 +34,7 @@ hide_program_hero: true
       "description": "{{ page.description | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "{{ site.title | default: "DokiPoki" }}",
+        "name": "{{ site.title | default: "DOKI POKI" }}",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [

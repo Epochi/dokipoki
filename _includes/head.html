@@ -14,7 +14,7 @@
     {%- if page.seo_title -%}
       {{ page.seo_title }}
     {%- elsif page.url == "/" -%}
-      Animatoriai vaikams Vilniuje | DOKIPOKI personažai
+      Animatoriai vaikams Vilniuje | DOKI POKI personažai
     {%- elsif page.title -%}
       {{ page.title }} | {{ site.title }}
     {%- else -%}
@@ -68,7 +68,7 @@
   <meta property="og:locale" content="lt_LT">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:type" content="{% if page.layout == 'post' or page.layout == 'personazas' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.og_title %}{{ page.og_title }}{% elsif page.seo_title %}{{ page.seo_title }}{% elsif page.url == '/' %}Animatoriai vaikams Vilniuje | DOKIPOKI personažai{% elsif page.personazas %}{{ page.personazas }} | {{ site.title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:title" content="{% if page.og_title %}{{ page.og_title }}{% elsif page.seo_title %}{{ page.seo_title }}{% elsif page.url == '/' %}Animatoriai vaikams Vilniuje | DOKI POKI personažai{% elsif page.personazas %}{{ page.personazas }} | {{ site.title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ page.og_description | default: meta_description | escape }}">
   <meta property="og:url" content="{{ canonical | absolute_url }}">
   <meta property="og:image" content="{{ og_image | absolute_url }}"/>
@@ -77,7 +77,7 @@
   Twitter
   {%- endcomment -%}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if page.twitter_title %}{{ page.twitter_title }}{% elsif page.seo_title %}{{ page.seo_title }}{% elsif page.url == '/' %}Animatoriai vaikams Vilniuje | DOKIPOKI personažai{% elsif page.personazas %}{{ page.personazas }} | {{ site.title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta name="twitter:title" content="{% if page.twitter_title %}{{ page.twitter_title }}{% elsif page.seo_title %}{{ page.seo_title }}{% elsif page.url == '/' %}Animatoriai vaikams Vilniuje | DOKI POKI personažai{% elsif page.personazas %}{{ page.personazas }} | {{ site.title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
   <meta name="twitter:description" content="{{ meta_description }}">
   <meta name="twitter:image" content="{{ og_image | absolute_url }}">
 
@@ -91,7 +91,7 @@
       {
         "@type": "Organization",
         "@id": "{{ '/' | absolute_url }}#organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}",
         "email": "mailto:{{ site.contact_email }}",
         "telephone": "{{ site.contact_phone_raw }}",
@@ -103,7 +103,7 @@
       {
         "@type": "LocalBusiness",
         "@id": "{{ '/' | absolute_url }}#localbusiness",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}",
         "email": "mailto:{{ site.contact_email }}",
         "telephone": "{{ site.contact_phone_raw }}",
@@ -157,7 +157,7 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "DokiPoki",
+          "name": "DOKI POKI",
           "item": "{{ '/' | absolute_url }}"
         },
         {
@@ -187,7 +187,7 @@
       "description": "{% if page.description %}{{ page.description | strip_html | strip_newlines | escape }}{% else %}{{ page.personazas | escape }} - vaikų švenčių personažas. Programa pritaikoma pagal jūsų poreikius.{% endif %}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}"
       },
       "areaServed": [
@@ -213,7 +213,7 @@
       "serviceType": "Animatorių personažai vaikų gimtadieniams",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}"
       },
       "areaServed": {
@@ -246,12 +246,12 @@
       "image": "{{ post_image | absolute_url }}",
       "author": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "logo": {
           "@type": "ImageObject",
           "url": "{{ '/img/components/baloon_logo250hx255w.png' | absolute_url }}"
@@ -270,7 +270,7 @@
       "serviceType": "Animatorių programos vaikų gimtadieniams ir renginiams",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ '/' | absolute_url }}"
       },
       "areaServed": [
@@ -345,7 +345,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "DokiPoki personažai",
+      "name": "DOKI POKI personažai",
       "itemListElement": [
         {%- for p in items -%}
           {%- capture img_path -%}
@@ -374,7 +374,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "DokiPoki programos",
+      "name": "DOKI POKI programos",
       "itemListElement": [
         {%- for p in program_items -%}
           {%- capture program_img_path -%}

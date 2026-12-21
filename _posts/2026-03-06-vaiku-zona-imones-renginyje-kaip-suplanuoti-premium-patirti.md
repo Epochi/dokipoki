@@ -1,7 +1,7 @@
 ---
 published: true
 title: "Vaikų zona įmonės renginyje: kaip suplanuoti premium patirtį"
-seo_title: "Vaikų zona įmonės renginyje | Premium animatorių planas | Doki Poki"
+seo_title: "Vaikų zona įmonės renginyje | Premium animatorių planas | DOKI POKI"
 description: "Kaip suplanuoti premium vaikų zoną įmonės renginyje: animatorių kiekis, srautų valdymas, veiklų planas ir individualiai įmonei pritaikyti kostiumai bei rekvizitai."
 ---
 
@@ -70,4 +70,4 @@ Tai leidžia išlaikyti tvarką net ir keičiantis situacijai.
 Jei ieškote tokio formato, peržiūrėkite mūsų puslapį:  
 [Įmonių renginiai su animatoriais vaikams](/programos/imoniu-renginiai/).
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

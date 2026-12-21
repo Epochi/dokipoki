@@ -2,7 +2,7 @@
 layout: programa
 title: "Velykos"
 order: 8
-intro: "Velykos su Doki Poki pašėlusiais zuikučiais: margučių paieška, ridenimo varžybos, kūrybinės veiklos ir smagūs žaidimai vaikams."
+intro: "Velykos su DOKI POKI pašėlusiais zuikučiais: margučių paieška, ridenimo varžybos, kūrybinės veiklos ir smagūs žaidimai vaikams."
 image: "/img/programos/velykos/IMG_2255.webp"
 card_image: "/img/programos/velykos/geriausianimatoriai.webp"
 permalink: /programos/velykos/
@@ -10,8 +10,8 @@ body_class: page-programa page-programa-velykos
 link: /programos/velykos/
 hide_program_header: true
 hide_program_hero: true
-seo_title: "Velykų programa vaikams su animatoriais Vilniuje | Doki Poki"
-description: "Velykų programa vaikams Vilniuje su Doki Poki animatoriais: zuikių varžybos, šokoladinių margučių paieška, ridenimas ir kūrybiniai žaidimai."
+seo_title: "Velykų programa vaikams su animatoriais Vilniuje | DOKI POKI"
+description: "Velykų programa vaikams Vilniuje su DOKI POKI animatoriais: zuikių varžybos, šokoladinių margučių paieška, ridenimas ir kūrybiniai žaidimai."
 ---
 
 <script type="application/ld+json">
@@ -34,7 +34,7 @@ description: "Velykų programa vaikams Vilniuje su Doki Poki animatoriais: zuiki
       "description": "{{ page.intro | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [
@@ -48,14 +48,14 @@ description: "Velykų programa vaikams Vilniuje su Doki Poki animatoriais: zuiki
 
 <div class="row" style="margin-top: 18px;">
   <div class="col s12">
-    <h1 class="section-header center-align">Velykos su Doki Poki pašėlusiais zuikučiais</h1>
+    <h1 class="section-header center-align">Velykos su DOKI POKI pašėlusiais zuikučiais</h1>
   </div>
 </div>
 
 <div class="row">
   <div class="col s12">
     <p class="kg-font kg-font--normal center-align" style="max-width: 880px; margin: 0 auto 18px auto;">
-      Velykų programa vaikams su Doki Poki animatoriais Vilniuje kupina judesio, juoko ir kūrybos.
+      Velykų programa vaikams su DOKI POKI animatoriais Vilniuje kupina judesio, juoko ir kūrybos.
       Jei ieškote Velykų idėjų vaikų šventei, ši programa padės viską įgyvendinti vienoje vietoje:
       nuo aktyvių žaidimų iki kūrybinių veiklų.
     </p>

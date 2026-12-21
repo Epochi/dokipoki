@@ -1,13 +1,13 @@
 ---
 published: true
 title: >-
-  Dideli renginiai, dideli įspūdžiai: kaip Doki Poki animatoriai kuria stebuklus
+  Dideli renginiai, dideli įspūdžiai: kaip DOKI POKI animatoriai kuria stebuklus
   vaikams
-seo_title: "Dideli renginiai vaikams: kaip suplanuoti programą | DokiPoki"
+seo_title: "Dideli renginiai vaikams: kaip suplanuoti programą | DOKI POKI"
 description: "Kaip planuoti didelius vaikų renginius: veiklų stotelės, programos, pertraukos ir patarimai, kad kiekvienas vaikas būtų įtrauktas."
 ---
 
-Neretai susilaukiame klausimų, ar galime surengti nepamirštamą renginuką įmonių darbuotojų vaikams ar miesto šventės svečiams. Žinoma, tvirtai atsakome TAIP! Doki Poki personažai turi daug patirties dirbant su dideliu vaikų skaičiumi ir puikiai prisitaiko prie klientų bei vaikučių poreikių. Paruošėme Jums  keletą patarimų, kad didelės šventės praeitų kuo sklandžiau ir smagiau! 
+Neretai susilaukiame klausimų, ar galime surengti nepamirštamą renginuką įmonių darbuotojų vaikams ar miesto šventės svečiams. Žinoma, tvirtai atsakome TAIP! DOKI POKI personažai turi daug patirties dirbant su dideliu vaikų skaičiumi ir puikiai prisitaiko prie klientų bei vaikučių poreikių. Paruošėme Jums  keletą patarimų, kad didelės šventės praeitų kuo sklandžiau ir smagiau! 
 
 ## PROGRAMA
 - Dideliuose renginiuose kiekvienas vaikas nori būti pastebėtas ir iš šventės išeiti su didžiule šypsena. Tokiems renginiams rekomenduojame rinktis **įspūdingesnes programas** ir veiklas, kurioms niekas neliktų abejingas.
@@ -33,4 +33,4 @@ Neretai susilaukiame klausimų, ar galime surengti nepamirštamą renginuką įm
 
 Tikimės, kad šie patarimai pagelbės Jums organizuojant didelius renginukus!
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

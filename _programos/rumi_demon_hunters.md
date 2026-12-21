@@ -10,8 +10,8 @@ card_focus_y: "32%"
 permalink: /programos/rumi-demon-hunters/
 body_class: page-programa page-programa-rumi-demon-hunters
 link: /programos/rumi-demon-hunters/
-seo_title: "Rumi from Demon Hunters programa vaikų šventei | DokiPoki"
-description: "Rumi from Demon Hunters programa vaikų šventei – muzika, šokiai, žaidimai ir aiškūs paketai greitam pasirinkimui. Rezervuokite datą su DokiPoki."
+seo_title: "Rumi from Demon Hunters programa vaikų šventei | DOKI POKI"
+description: "Rumi from Demon Hunters programa vaikų šventei – muzika, šokiai, žaidimai ir aiškūs paketai greitam pasirinkimui. Rezervuokite datą su DOKI POKI."
 og_image: "/img/programos/rumi-demon-hunters/GV_0317 (4).webp"
 hide_program_header: true
 hide_program_hero: true
@@ -38,7 +38,7 @@ hide_program_hero: true
       "description": "{{ page.description | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [

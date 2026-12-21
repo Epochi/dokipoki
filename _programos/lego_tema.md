@@ -11,7 +11,7 @@ hero_focus_y: "71%"
 permalink: /programos/lego-lenktynes/
 body_class: page-programa page-programa-lego-tema
 link: /programos/lego-lenktynes/
-seo_title: "LEGO lenktynės vaikų gimtadieniui ir renginiams Vilniuje | Doki Poki"
+seo_title: "LEGO lenktynės vaikų gimtadieniui ir renginiams Vilniuje | DOKI POKI"
 description: "LEGO lenktynės vaikų gimtadieniams, prekybos centrų renginiams ir įmonių šventėms: lenktynių trasa, konstravimo iššūkiai, animatoriai ir sklandžiai suplanuota renginio eiga Vilniuje bei Kaune."
 og_image: "/img/programos/lego/Hero.jpg"
 ---
@@ -37,7 +37,7 @@ og_image: "/img/programos/lego/Hero.jpg"
       "description": "{{ page.description | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [

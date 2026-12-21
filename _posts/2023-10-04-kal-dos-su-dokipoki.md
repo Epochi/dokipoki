@@ -1,7 +1,7 @@
 ---
 published: true
-title: KALĖDOS SU DOKIPOKI!
-seo_title: "Kalėdos su DokiPoki: programos vaikų šventėms"
+title: KALĖDOS SU DOKI POKI!
+seo_title: "Kalėdos su DOKI POKI: programos vaikų šventėms"
 description: "Kalėdinės programos vaikams su Kalėdų Seneliu, Elfais, Kosmonautais, Hariu Poteriu ir Hermiona šeimų, darželių bei įmonių šventėms."
 ---
 
@@ -51,4 +51,4 @@ Kalėdų Senelis kartu su pašėlusiais Kosmonautais, išdykėliais Elfais, patr
 
 Kalėdų Senelis su savo draugais nekantrauja Jus visus pamatyti, apkabinti ir drauge sukurti Kalėdų stebuklą!
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!

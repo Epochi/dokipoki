@@ -7,7 +7,7 @@ image: "/img/programos/neonine-programa/Hero.webp"
 permalink: /programos/neonine-programa/
 body_class: page-programa page-programa-neonine-programa
 link: /programos/neonine-programa/
-seo_title: "Neoninė programa vaikų šventėms Vilniuje | Doki Poki"
+seo_title: "Neoninė programa vaikų šventėms Vilniuje | DOKI POKI"
 description: "Neoninė programa (vykdoma tamsoje): neoninė diskoteka, plaukučių dažymas, šviečiančios tatuiruotės, balionų mūšis ir neoninis slime."
 ---
 
@@ -31,7 +31,7 @@ description: "Neoninė programa (vykdoma tamsoje): neoninė diskoteka, plaukuči
       "description": "{{ page.intro | strip_newlines | escape }}",
       "provider": {
         "@type": "Organization",
-        "name": "DokiPoki",
+        "name": "DOKI POKI",
         "url": "{{ "/" | absolute_url }}"
       },
       "areaServed": [

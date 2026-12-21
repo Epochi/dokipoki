@@ -1,11 +1,11 @@
 ---
 published: true
 title: Kaip išsirinkti tobulą vietą vaiko gimtadieniui?
-seo_title: "Kaip išsirinkti vietą vaiko gimtadieniui? | DokiPoki"
+seo_title: "Kaip išsirinkti vietą vaiko gimtadieniui? | DOKI POKI"
 description: "Palyginame gimtadienio šventę namuose, kavinėje ir sodyboje: į ką atkreipti dėmesį renkantis vietą ir programą vaikams."
 ---
 
-Vaiko gimtadienis – viena laukiamiausių metų švenčių, kupina juoko, šypsenų ir nepamirštamų akimirkų. Tačiau neretai tėveliams kyla klausimas: **kur geriausia švęsti vaiko gimtadienį – namuose, kavinėje ar sodyboje?** DokiPoki animatorių komanda dalijasi patarimais, kurie padės lengviau apsispręsti ir sukurti šventę be streso.
+Vaiko gimtadienis – viena laukiamiausių metų švenčių, kupina juoko, šypsenų ir nepamirštamų akimirkų. Tačiau neretai tėveliams kyla klausimas: **kur geriausia švęsti vaiko gimtadienį – namuose, kavinėje ar sodyboje?** DOKI POKI animatorių komanda dalijasi patarimais, kurie padės lengviau apsispręsti ir sukurti šventę be streso.
 
 ## ŠVENTĖ NAMUOSE
 
@@ -25,7 +25,7 @@ Tai vienas populiariausių pasirinkimų, kai norisi viską turėti vienoje vieto
 - Patogu didesniam svečių skaičiui  
 - Dažnai būna pritaikyta vaikų šventėms  
 
-Svarbu pasitikslinti, kiek erdvės bus skirta aktyvioms veikloms. DokiPoki animatoriai visuomet prisitaiko prie vietos galimybių ir parenka tinkamas veiklas – nuo ramių žaidimų iki energingų šokių.
+Svarbu pasitikslinti, kiek erdvės bus skirta aktyvioms veikloms. DOKI POKI animatoriai visuomet prisitaiko prie vietos galimybių ir parenka tinkamas veiklas – nuo ramių žaidimų iki energingų šokių.
 
 ## ŠVENTĖ SODYBOJE AR LAUKE
 
@@ -47,6 +47,6 @@ Lauko šventėms rekomenduojame programas su muilo burbulais, putų patranka, sp
 
 Kiekviena šventė yra unikali, todėl nėra vieno teisingo sprendimo – svarbiausia, kad vaikas jaustųsi ypatingas, pastebėtas ir laimingas.
 
-DokiPoki personažai visada pasiruošę padėti išsirinkti tinkamiausią variantą ir pritaikyti programą būtent Jūsų šventei 💫
+DOKI POKI personažai visada pasiruošę padėti išsirinkti tinkamiausią variantą ir pritaikyti programą būtent Jūsų šventei 💫
 
-Su 🤍 DokiPoki personažai!
+Su 🤍 DOKI POKI personažai!
